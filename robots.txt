@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://apexgifting.github.io/apex-advertising-dubai/sitemap.xml
